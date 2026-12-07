@@ -1,0 +1,8 @@
+GERAR O .EXE (Windows)
+1. Instale o Node.js (versao LTS): https://nodejs.org
+2. Descompacte esta pasta e de duplo clique em gerar-exe.bat
+3. Aguarde. O programa fica em dist\ (arquivo "Orcamentos Jaime ... .exe"). Esse unico arquivo pode ser copiado para o PC do Jaime.
+
+Para apenas testar antes de gerar: abra o terminal na pasta e rode: npm install  e depois  npm start
+
+Orcamentos salvos ficam em Documentos\Orcamentos Jaime (um arquivo por orcamento).

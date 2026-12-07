@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orçamento – Jaime Premoldados</title>
+<style>
+:root{--bg:#e9ecf1;--tag:#667085;--navy:#0f2a52;--or:#f07a1a;--soft:#f1f4f8;--line:#cfd6e0;--mute:#5d6b82;--grn:#1e7b4a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151c;--tag:#9aa3b5}}
+:root[data-theme="dark"]{--bg:#12151c;--tag:#9aa3b5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font:14px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}
+.tag{font-size:12px;color:var(--tag);text-align:center;margin:12px 8px 8px}
+.scroll{overflow-x:auto;padding:0 8px 16px}
+.paper{width:720px;margin:0 auto;background:#fff;color:#1c2230;position:relative;overflow:hidden;box-shadow:0 2px 12px #0003}
+.top{display:block;width:100%;height:auto}
+.paper::before{content:"JP";position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);font:900 400px/1 system-ui;color:#0f2a5209;z-index:0;pointer-events:none;letter-spacing:-20px}
+.hd{display:flex;justify-content:space-between;align-items:center;padding:16px 28px}
+.brand{display:flex;align-items:center;gap:12px}
+.jp{width:84px;height:80px;flex:none}
+.bn{font:900 34px/1 system-ui;color:var(--navy);letter-spacing:1px}
+.bs{letter-spacing:.45em;color:var(--or);font-weight:700;font-size:12px;border-bottom:2px solid var(--or);padding-bottom:4px;margin-bottom:4px}
+.sl{font-size:10px;font-weight:700;color:var(--navy)}
+.ct{width:225px;border-left:1px solid var(--line);padding-left:12px;font-size:11px;line-height:1.2}
+.ct div{display:flex;align-items:center;gap:8px;padding:3px 0;border-bottom:1px solid var(--line)}.ct div:last-child{border:0}
+.ct i{width:24px;height:24px;border-radius:50%;background:var(--navy);display:grid;place-items:center;font-style:normal;font-size:12px;flex:none}
+.ct b{display:block;color:var(--navy);font-size:10px}
+h1{margin:6px 0 2px;text-align:center;color:var(--navy);font-size:20px}
+.sub{display:flex;justify-content:center;gap:6px;align-items:center;color:var(--mute);font-size:12px;border-bottom:2px solid var(--or);margin:0 28px;padding-bottom:10px}
+.sub input{width:70px;text-align:center}
+input{font:inherit;color:inherit;border:0;border-bottom:1px dashed transparent;background:transparent;padding:3px 4px;width:100%;border-radius:3px}
+input:hover,input:focus{background:#fff6ec;border-bottom-color:var(--or);outline:0}
+.box{margin:12px 28px;border:1px solid var(--line);border-radius:8px;background:var(--soft)}
+.r{display:flex;align-items:center;padding:8px 14px;gap:10px}
+.r+.r{border-top:1px solid var(--line)}
+.l{font-size:10px;font-weight:800;color:var(--mute);text-transform:uppercase;white-space:nowrap}
+.sec{margin:14px 28px 4px;font-weight:800;color:var(--navy);font-size:13px}
+.ds{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:10px 14px}
+.ds div{display:flex;align-items:center;gap:6px}
+table{width:calc(100% - 56px);margin:10px 28px 0;border-collapse:collapse;font-size:12px}
+th{background:var(--navy);color:#fff;font-size:11px;padding:9px 6px}
+td{border:1px solid var(--line);padding:2px 4px}
+td.n{text-align:right}
+.x{border:0;background:none;color:#c0392b;font-size:16px;cursor:pointer;width:22px}
+.add{margin:8px 28px 0;border:1px dashed var(--or);color:var(--or);background:none;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 28px 6px}
+.op{border:1px solid var(--line);border-top:4px solid var(--or);border-radius:8px;background:var(--soft);padding:10px;text-align:center}
+.op .t{font-weight:800;color:var(--navy);font-size:12px}
+.op .fr{display:flex;justify-content:center;align-items:center;gap:4px;font-size:12px;margin:6px 0}
+.op .fr input{width:90px;text-align:center}
+.op .k{font-size:10px;font-weight:800;color:var(--mute)}
+.op .v{font-size:24px;color:var(--grn);margin-top:2px}
+.nt{text-align:center;color:var(--mute);font-size:11px;margin:10px 28px 18px}
+.ft{background:linear-gradient(112deg,var(--navy) 0 68%,#e4e7ec 68%);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:16px 20px 16px 28px;font-size:11px;font-weight:700;text-align:center;border-top:5px solid var(--or);position:relative;z-index:1}
+.ft>div:not(.sg){padding:0 14px;border-left:1px solid #5f7396}.ft>div:first-child{border-left:0}
+.ft i{display:grid;place-items:center;width:40px;height:40px;margin:0 auto 6px;border-radius:50%;background:#fff;font-style:normal;font-size:22px}
+.ft .sg{color:var(--navy);width:200px}.ft .sg span{font:italic 22px 'Brush Script MT','Segoe Script',cursive}.ft .sg b{font-size:13px}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 12px;background:var(--navy);color:#fff}
+.bar button{font:inherit;font-weight:700;border:0;border-radius:6px;padding:8px 14px;cursor:pointer;background:#fff;color:var(--navy)}
+.bar button.p{background:var(--or);color:#fff}
+#msg{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#0f2a52;color:#fff;padding:12px 22px;border-radius:30px;font-weight:700;box-shadow:0 4px 16px #0004;z-index:30}#msg:empty{display:none}
+body{background:#eef1f6!important;color:#1c2230}
+.app{display:flex;min-height:100vh}
+.side{width:230px;flex:none;background:linear-gradient(180deg,#0f2a52,#0a1d3a);color:#fff;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;border-right:4px solid #f07a1a;z-index:6}
+.sb0{display:flex;gap:10px;align-items:center;padding:18px 16px;border-bottom:1px solid #ffffff22}
+.sb0 .lg{width:44px;height:42px;flex:none}.sb0 b{font-size:20px;letter-spacing:1px;display:block}.sb0 small{font-size:10px;letter-spacing:.3em;color:#f07a1a;font-weight:700}
+.side nav{display:flex;flex-direction:column;gap:4px;padding:14px 10px;flex:1}
+.side nav button{all:unset;cursor:pointer;padding:13px 14px;border-radius:10px;font-weight:600;font-size:16px;color:#cfd8e8;display:flex;gap:10px;align-items:center}
+.side nav button:hover{background:#ffffff14;color:#fff}.side nav button:focus-visible{outline:2px solid #fff}
+.side nav button.on{background:#f07a1a;color:#fff}
+.sf{padding:14px;font-size:11px;color:#8fa0bd;border-top:1px solid #ffffff22}
+.main{flex:1;min-width:0;min-height:100vh}
+.pg0{max-width:820px;margin:0 auto;padding:28px 20px}.pg0 h1{margin:0;color:#0f2a52;font-size:30px}.pg0>p{color:#5d6b82;font-size:17px;margin:4px 0 22px}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.bc{border:0;border-top:5px solid #0f2a52;background:#fff;border-radius:16px;padding:24px 18px;text-align:left;cursor:pointer;box-shadow:0 2px 10px #0f2a5214;font:inherit;color:#1c2230;display:flex;flex-direction:column;gap:6px}
+.bc.o{border-top-color:#f07a1a;background:#f07a1a;color:#fff}.bc i{font-style:normal;font-size:34px}.bc b{font-size:19px}.bc small{font-size:14px;opacity:.8}.bc:hover{transform:translateY(-2px)}
+.tb{width:720px;max-width:100%;margin:12px auto 10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tb button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:11px 16px;cursor:pointer;background:#fff;color:#0f2a52;box-shadow:0 1px 4px #0001}.tb button.p{background:#f07a1a;color:#fff}
+.card{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#f1f4f8;border-radius:12px;padding:12px 14px;margin-bottom:10px}.ci{flex:1;min-width:180px}.ci b{display:block}.ci small{color:#5d6b82}
+.card .del{background:#c0392b}
+@media(max-width:800px){.app{flex-direction:column}.side{width:100%;height:auto;position:static;border-right:0;border-bottom:4px solid #f07a1a}.side nav{flex-direction:row;overflow-x:auto;padding:8px}.side nav button{white-space:nowrap;padding:10px 12px;font-size:14px}.sf,.sb0 small{display:none}.sb0{padding:10px 14px}}
+@media print{.side,.tb,#msg{display:none!important}.app{display:block}.main{background:#fff}}
+.bar .tab{background:transparent;color:#fff;border:2px solid #ffffff55}.bar .tab.on{background:#fff;color:var(--navy)}
+#add{margin-right:8px}#add2{margin-left:0}
+tfoot.empty{opacity:.55}
+.pg{max-width:760px;margin:16px auto;padding:16px;font-size:16px;background:#fff;color:#1c2230;border-radius:10px}
+.pg input,.pg select{border:1px solid var(--line);background:#fff;padding:10px;font-size:16px;border-radius:8px}
+.form{display:grid;grid-template-columns:110px 1fr 130px;gap:8px;margin-bottom:12px}.form button{grid-column:1/-1}
+.srt{display:flex;gap:8px;align-items:center;margin:10px 0;flex-wrap:wrap}.srt input{flex:1;min-width:120px;width:auto}
+.pr{display:grid;grid-template-columns:90px 1fr 100px auto;gap:8px;margin-bottom:8px}.pr button{background:#c0392b!important}
+.pg button,dialog button{font:inherit;font-weight:700;border:0;border-radius:8px;padding:10px 14px;cursor:pointer;background:var(--navy);color:#fff}
+.kb{display:flex!important;justify-content:space-between;gap:10px;width:100%;text-align:left;background:#f1f4f8!important;color:#1c2230!important;margin:4px 0}
+@media(max-width:600px){.pr{grid-template-columns:1fr 1fr}.pr input:nth-child(2){grid-column:1/-1}.form{grid-template-columns:1fr 1fr}.form input:nth-child(2){grid-column:1/-1}}
+@media print{tfoot.empty{display:none}}
+dialog{border:0;border-radius:10px;padding:16px;width:min(480px,92vw)}
+.li{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #ddd}.li span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@page{size:A4;margin:0}
+@media print{.bar,.add,.x{display:none!important}body{background:#fff}.scroll{padding:0}.paper{width:100%;box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="app"><aside class="side"><div class="sb0"><svg class="lg" viewBox="0 0 92 84"><path d="M6 4H36V54Q36 80 14 80Q4 80 1 72V58H12Q14 66 19 66Q24 66 24 54V16H6Z" fill="#fff"/><path fill-rule="evenodd" d="M42 4H68Q90 4 90 26Q90 48 68 48H56V80H42ZM56 16V36H66Q76 36 76 26Q76 16 66 16Z" fill="#9aa6bb"/><path d="M42 4H56V18Q46 18 42 28Z" fill="#f07a1a"/></svg><div><b>JAIME</b><small>PREMOLDADOS</small></div></div>
+<nav><button id="nH" class="on">🏠 Início</button><button id="nN">➕ Novo orçamento</button><button id="nO">📝 Orçamento atual</button><button id="nS">📁 Salvos</button><button id="nP">📦 Produtos</button></nav>
+<div class="sf">Seus orçamentos ficam em<br>Documentos\Orçamentos Jaime</div></aside>
+<main class="main">
+<section id="pgH" class="pg0"><h1>Olá, Jaime! 👋</h1><p>O que você quer fazer hoje?</p>
+<div class="big"><button id="hNew" class="bc o"><i>➕</i><b>Fazer novo orçamento</b><small>Preencher e gerar o PDF</small></button>
+<button id="hSaved" class="bc"><i>📁</i><b>Orçamentos salvos</b><small id="cS">–</small></button>
+<button id="hProd" class="bc"><i>📦</i><b>Meus produtos</b><small id="cP">–</small></button></div></section>
+<div id="msg"></div>
+<div class="scroll" id="pgO" hidden><div class="tb"><button id="bSave">💾 Salvar</button><button id="bPdf" class="p">📄 Exportar PDF</button><button id="bNew">🧹 Limpar</button></div><div class="paper">
+<svg class="top" viewBox="0 0 720 40" preserveAspectRatio="none"><polygon points="0,0 720,0 720,3 430,9 0,30" fill="#0f2a52"/><polygon points="0,30 430,9 720,3 720,6 430,13 0,35" fill="#f07a1a"/><polygon points="470,13 720,7 720,20 560,22" fill="#b9bec6"/></svg>
+<div class="hd">
+  <div class="brand"><svg class="jp" viewBox="0 0 92 84"><path d="M6 4H36V54Q36 80 14 80Q4 80 1 72V58H12Q14 66 19 66Q24 66 24 54V16H6Z" fill="#0f2a52"/><path fill-rule="evenodd" d="M42 4H68Q90 4 90 26Q90 48 68 48H56V80H42ZM56 16V36H66Q76 36 76 26Q76 16 66 16Z" fill="#7b7f86"/><path d="M42 4H56V18Q46 18 42 28Z" fill="#f07a1a"/></svg><div><div class="bn">JAIME</div><div class="bs">PREMOLDADOS</div><div class="sl">QUALIDADE QUE SUSTENTA,<br>CONFIANÇA QUE CONSTRÓI.</div></div></div>
+  <div class="ct"><div><i>🪪</i><span><b>CNPJ</b>62.434.706/0001-19</span></div><div><i>📍</i><span><b>ENDEREÇO</b>Rua Neiva de Oliveira<br>CEP 45.601-135</span></div><div><i>🏢</i><span><b>BAIRRO</b>Lomanto Junior</span></div><div><i>🗺️</i><span><b>CIDADE / ESTADO</b>Itabuna – Bahia</span></div><div><i>📞</i><span><b>TELEFONE</b>71 9 9626 9873</span></div></div>
+</div>
+<h1>ORÇAMENTO / PROPOSTA COMERCIAL</h1>
+<div class="sub">Solicitação nº <input value="12084"> | Data: <input value="10/11/2026"></div>
+
+<div class="box">
+  <div class="r"><span class="l">Cliente</span><input value="SSN INCORPORAÇÕES E EMPREENDIMENTOS LTDA." style="font-weight:700"></div>
+  <div class="r"><span class="l">Solicitante</span><input value="Almoxarifado Infinity"><span class="l">Obra</span><input value="9 - Infinity Park"></div>
+</div>
+
+<div class="sec">DADOS DA SOLICITAÇÃO</div>
+<div class="box"><div class="ds">
+  <div><span class="l">Insumo</span><input value="78498"></div>
+  <div><span class="l">Previsão</span><input value="03/12/2026"></div>
+  <div><span class="l">Qt. pend.</span><input value="38 un."></div>
+  <div><span class="l">Autoriz.</span><input value="Sim" style="color:var(--grn);font-weight:700"></div>
+</div></div>
+
+<table><thead><tr><th style="width:12%">CÓDIGO</th><th>DESCRIÇÃO</th><th style="width:10%">QTD.</th><th style="width:15%">UNITÁRIO</th><th style="width:16%">SUBTOTAL</th><th style="width:22px"></th></tr></thead><tbody id="rows"></tbody><tfoot id="mo"><tr><td style="text-align:center;color:#999">–</td><td><input data-m value="Mão de obra"></td><td style="text-align:center">1</td><td><input data-m type="number" min="0" step="0.01" placeholder="0,00"></td><td class="n sb"></td><td></td></tr></tfoot></table>
+<button class="add" id="add">+ Adicionar item</button><button class="add" id="add2">+ Produto do catálogo</button>
+
+<div class="opts">
+  <div class="op"><input class="t" value="OPÇÃO 1 - ITABUNA" style="text-align:center"><div class="fr">Frete: R$ <input type="number" min="0" step="0.01" value="0" data-f></div><div class="k"></div><div class="v"></div></div>
+  <div class="op"><input class="t" value="OPÇÃO 2 - ILHÉUS E REGIÃO" style="text-align:center"><div class="fr">Frete: R$ <input type="number" min="0" step="0.01" value="400" data-f></div><div class="k"></div><div class="v"></div></div>
+</div>
+<div class="nt"><input value="Valores em reais (R$). Entrega conforme a opção escolhida pelo cliente." style="text-align:center"></div>
+
+<div class="ft"><div><i>🏅</i>PRODUTOS DE<br>ALTA QUALIDADE</div><div><i>🧱</i>SOLUÇÕES EM<br>PRÉ-MOLDADOS</div><div><i>⛑️</i>COMPROMISSO COM<br>O CLIENTE</div><div class="sg"><span>Construímos hoje,</span><br><b>PARA DURAR SEMPRE!</b></div></div>
+</div></div>
+<div id="pgP" class="pg" hidden>
+<h2 style="margin-top:0">Meus produtos</h2>
+<div class="form"><input id="pC" placeholder="Código (opcional)"><input id="pD" placeholder="Nome do produto"><input id="pV" type="number" min="0" step="0.01" placeholder="Valor (R$)"><button id="pAdd">+ Adicionar produto</button></div>
+<div class="srt">Ordenar por: <select id="pS"><option value="n">Nome (A–Z)</option><option value="a">Menor valor</option><option value="d">Maior valor</option><option value="r">Mais recentes</option></select><input id="pQ" placeholder="Buscar produto..."></div>
+<div id="pL"></div>
+</div>
+<div id="pgS" class="pg" hidden><h2 style="margin-top:0">Orçamentos salvos</h2><input id="sQ" placeholder="Buscar por número ou cliente..." style="margin-bottom:12px"><div id="sL"></div></div>
+</main></div>
+<dialog id="dpk"><b>Escolha o produto</b><input id="kQ" placeholder="Buscar..." style="margin:8px 0;border:1px solid #ccc"><div id="kL"></div><p><button onclick="dpk.close()">Fechar</button></p></dialog>
+<dialog id="dlg"><b>Orçamentos salvos</b><div id="ul"></div><p><button onclick="dlg.close()">Fechar</button></p></dialog>
+<script>
+if(!window.api){(function(){var S={};try{S=window.localStorage}catch(e){}
+function g(k,d){try{var v=JSON.parse(S.getItem(k));return v==null?d:v}catch(e){return d}}
+function s(k,v){try{S.setItem(k,JSON.stringify(v))}catch(e){}}
+window.confirm=function(){return true};
+window.api={save:function(n,d){var i=g('orc:i',{});i[n]=Date.now();s('orc:i',i);s('orc:'+n,d);return Promise.resolve(n)},
+list:function(){var i=g('orc:i',{});return Promise.resolve(Object.keys(i).map(function(n){return {name:n,t:i[n]}}).sort(function(a,b){return b.t-a.t}))},
+read:function(n){return Promise.resolve(g('orc:'+n,null))},
+del:function(n){var i=g('orc:i',{});delete i[n];s('orc:i',i);return Promise.resolve()},
+pdf:function(){toast('O PDF funciona no programa instalado');return Promise.resolve(false)},
+catGet:function(){return Promise.resolve(g('cat',null))},catSet:function(c){s('cat',c);return Promise.resolve()}}})()}
+var rows=document.getElementById('rows'),dlg=document.getElementById('dlg');
+var fmt=function(v){return 'R$ '+v.toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.')};
+function addRow(v){
+  v=v||['-','',1,0];
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td><input style="text-align:center"></td><td><input></td><td><input type="number" min="0" style="text-align:center"></td><td><input type="number" min="0" step="0.01"></td><td class="n sb"></td><td><button class="x" title="Remover">×</button></td>';
+  var i=tr.querySelectorAll('input');for(var k=0;k<4;k++)i[k].value=v[k];
+  tr.addEventListener('input',calc);
+  tr.querySelector('.x').onclick=function(){tr.remove();calc()};
+  rows.appendChild(tr);calc();
+}
+function calc(){
+  var t=0;
+  rows.querySelectorAll('tr').forEach(function(tr){
+    var i=tr.querySelectorAll('input'),s=(parseFloat(i[2].value)||0)*(parseFloat(i[3].value)||0);
+    tr.querySelector('.sb').textContent=fmt(s);t+=s;
+  });
+  var mi=document.querySelectorAll('#mo input'),mv=parseFloat(mi[1].value)||0,mo=document.getElementById('mo');
+  mo.querySelector('.sb').textContent=fmt(mv);mo.className=mv>0?'':'empty';t+=mv;
+  document.querySelectorAll('.op').forEach(function(o){
+    var f=parseFloat(o.querySelector('[data-f]').value)||0;
+    o.querySelector('.k').textContent=f>0?'TOTAL COM FRETE':'TOTAL';
+    o.querySelector('.v').textContent=fmt(t+f);
+  });
+}
+function fixed(){return [].filter.call(document.querySelectorAll('.paper input'),function(i){return !i.closest('tbody')&&!i.closest('tfoot')})}
+function getData(){return {m:[].map.call(document.querySelectorAll('#mo input'),function(i){return i.value}),f:fixed().map(function(i){return i.value}),r:[].map.call(rows.querySelectorAll('tr'),function(tr){return [].map.call(tr.querySelectorAll('input'),function(i){return i.value})})}}
+function setData(d){if(d.m){var mi=document.querySelectorAll('#mo input');mi[0].value=d.m[0];mi[1].value=d.m[1]}var f=fixed();d.f.forEach(function(v,k){if(f[k])f[k].value=v});rows.innerHTML='';d.r.forEach(addRow);if(!d.r.length)addRow();calc();dirty=false}
+var DEF=getData().f;
+function blank(){var f=DEF.slice();f[0]='';f[1]=new Date().toLocaleDateString('pt-BR');for(var k=2;k<8;k++)f[k]='';setData({f:f,r:[],m:['Mão de obra','']})}
+function fname(){var f=fixed();return ((f[0].value||'sem numero')+' - '+(f[2].value||'sem cliente')).slice(0,80)}
+function toast(t){var m=document.getElementById('msg');m.textContent=t;setTimeout(function(){m.textContent=''},3000)}
+function save(){api.save(fname(),getData()).then(function(n){dirty=false;toast('✔ Orçamento salvo: '+n)})}
+function openList(){api.list().then(function(L){
+  var ul=document.getElementById('ul');ul.innerHTML='';
+  if(!L.length)ul.textContent='Nenhum orçamento salvo ainda.';
+  L.forEach(function(o){
+    var li=document.createElement('div');li.className='li';
+    var s=document.createElement('span');s.textContent=o.name;
+    var a=document.createElement('button');a.textContent='Abrir';
+    a.onclick=function(){api.read(o.name).then(function(d){setData(d);dlg.close()})};
+    var x=document.createElement('button');x.textContent='Excluir';
+    x.onclick=function(){if(confirm('Excluir "'+o.name+'"?'))api.del(o.name).then(openList)};
+    li.append(s,a,x);ul.appendChild(li);
+  });
+  dlg.showModal();
+})}
+document.querySelectorAll('[data-f]').forEach(function(i){i.addEventListener('input',calc)});
+document.getElementById('add').onclick=function(){addRow()};
+document.getElementById('bNew').onclick=function(){if(confirm('Começar um orçamento novo? O que não foi salvo será perdido.'))blank()};
+document.getElementById('bSave').onclick=save;
+nH.onclick=function(){go('H')};nN.onclick=newOrc;nO.onclick=function(){go('O')};nS.onclick=function(){go('S')};nP.onclick=function(){go('P')};hNew.onclick=newOrc;hSaved.onclick=function(){go('S')};hProd.onclick=function(){go('P')};sQ.oninput=renderSaved;
+document.getElementById('bPdf').onclick=function(){api.pdf(fname()).then(function(p){if(p)toast('PDF salvo')})};
+document.addEventListener('keydown',function(e){if(e.ctrlKey&&e.key==='s'){e.preventDefault();save()}});
+var SEED=[{c:'78498',d:'Pingadeira calha de cimento - tipo reta, 26 x 75 cm',p:18,t:1},{c:'',d:'Piso tátil direcional 30 x 30 cm',p:3,t:2}],CAT=[];
+function saveCat(){api.catSet(CAT)}
+function sortedCat(){
+  var s=pS.value,q=pQ.value.toLowerCase(),L=CAT.filter(function(p){return (p.c+' '+p.d).toLowerCase().indexOf(q)>-1});
+  L.sort(s=='n'?function(a,b){return a.d.localeCompare(b.d,'pt-BR')}:s=='a'?function(a,b){return a.p-b.p}:s=='d'?function(a,b){return b.p-a.p}:function(a,b){return b.t-a.t});
+  return L}
+function renderCat(){
+  pL.innerHTML='';var L=sortedCat();
+  if(!L.length)pL.textContent=CAT.length?'Nada encontrado.':'Nenhum produto ainda. Adicione o primeiro acima.';
+  L.forEach(function(p){
+    var r=document.createElement('div');r.className='pr';
+    [['c','Código'],['d','Produto'],['p','Valor R$']].forEach(function(f){
+      var i=document.createElement('input');i.placeholder=f[1];
+      if(f[0]=='p'){i.type='number';i.min=0;i.step='0.01'}
+      i.value=p[f[0]];
+      i.oninput=function(){p[f[0]]=f[0]=='p'?(parseFloat(i.value)||0):i.value;saveCat()};
+      r.appendChild(i)});
+    var x=document.createElement('button');x.textContent='Excluir';
+    x.onclick=function(){if(confirm('Excluir "'+p.d+'"?')){CAT=CAT.filter(function(q){return q!==p});saveCat();renderCat()}};
+    r.appendChild(x);pL.appendChild(r)})}
+function renderPick(){
+  var q=kQ.value.toLowerCase(),L=CAT.filter(function(p){return (p.c+' '+p.d).toLowerCase().indexOf(q)>-1}).sort(function(a,b){return a.d.localeCompare(b.d,'pt-BR')});
+  kL.innerHTML='';
+  if(!L.length)kL.textContent=CAT.length?'Nada encontrado.':'Cadastre seus produtos na aba Produtos.';
+  L.forEach(function(p){
+    var b=document.createElement('button');b.className='kb';
+    var a=document.createElement('span'),c=document.createElement('b');a.textContent=p.d;c.textContent=fmt(p.p);b.append(a,c);
+    b.onclick=function(){addRow([p.c||'-',p.d,1,p.p]);dpk.close();toast('Item adicionado')};
+    kL.appendChild(b)})}
+function go(p){['H','O','S','P'].forEach(function(k){document.getElementById('pg'+k).hidden=k!=p;document.getElementById('n'+k).classList.toggle('on',k==p)});if(p=='P')renderCat();if(p=='S')renderSaved();if(p=='H')stats();window.scrollTo(0,0)}
+var dirty=false;
+document.addEventListener('input',function(e){if(e.target.closest&&e.target.closest('.paper'))dirty=true});
+function newOrc(){if(dirty&&!confirm('Há alterações não salvas. Começar um novo mesmo assim?'))return;blank();go('O')}
+function today(){return new Date().toLocaleDateString('pt-BR')}
+function btn(t,f){var b=document.createElement('button');b.textContent=t;b.onclick=f;return b}
+function stats(){api.list().then(function(L){cS.textContent=L.length==1?'1 orçamento':L.length+' orçamentos'});cP.textContent=CAT.length==1?'1 produto':CAT.length+' produtos'}
+function renderSaved(){api.list().then(function(L){
+  var q=sQ.value.toLowerCase();L=L.filter(function(o){return o.name.toLowerCase().indexOf(q)>-1});
+  sL.innerHTML='';if(!L.length)sL.textContent=q?'Nada encontrado.':'Nenhum orçamento salvo ainda.';
+  L.forEach(function(o){
+    var c=document.createElement('div');c.className='card';
+    var i=document.createElement('div');i.className='ci';var b=document.createElement('b');b.textContent=o.name;
+    var d=document.createElement('small');d.textContent='Salvo em '+new Date(o.t).toLocaleDateString('pt-BR');i.append(b,d);
+    var a=btn('Abrir',function(){api.read(o.name).then(function(x){setData(x);go('O')})});
+    var m=btn('Usar como modelo',function(){api.read(o.name).then(function(x){x.f[0]='';x.f[1]=today();setData(x);go('O');toast('Novo orçamento criado a partir do modelo')})});
+    var x=btn('Excluir',function(){if(confirm('Excluir "'+o.name+'"?'))api.del(o.name).then(renderSaved)});x.className='del';
+    c.append(i,a,m,x);sL.appendChild(c)})})}
+
+pAdd.onclick=function(){var d=pD.value.trim();if(!d){toast('Digite o nome do produto');return}
+  CAT.push({c:pC.value.trim(),d:d,p:parseFloat(pV.value)||0,t:Date.now()});pC.value=pD.value=pV.value='';saveCat();renderCat();toast('Produto adicionado')};
+pS.onchange=renderCat;pQ.oninput=renderCat;kQ.oninput=renderPick;
+document.getElementById('add2').onclick=function(){kQ.value='';renderPick();dpk.showModal()};
+document.getElementById('mo').addEventListener('input',calc);
+api.catGet().then(function(c){CAT=c||SEED;if(!c)saveCat();stats()});
+blank();
+</script>
+</body>
+</html>

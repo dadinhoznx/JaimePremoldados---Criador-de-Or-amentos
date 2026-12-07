@@ -1,0 +1,26 @@
+{
+  "name": "orcamentos-jaime",
+  "version": "1.0.0",
+  "description": "Gerador de orçamentos - Jaime Premoldados",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.jaime.orcamentos",
+    "productName": "Orcamentos Jaime",
+    "win": {
+      "target": "portable"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html"
+    ]
+  }
+}
